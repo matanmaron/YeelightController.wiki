@@ -1,6 +1,8 @@
 A simple Python app to control Yeelight smart bulbs from your Linux desktop. The app runs in the system tray, allowing you to start/stop the connection, input the IP address, and quit the app easily.
 
-Features
+
+
+**Features**
 
 Input Yeelight bulb IP address directly in the app.
 
@@ -16,7 +18,9 @@ Option to permanently quit the app from the GUI.
 
 Remembers the last used IP address between sessions.
 
-Dependencies
+
+
+**Dependencies**
 
 Python 3.13+
 
@@ -28,7 +32,9 @@ Optional (for building a standalone executable):
 
 PyInstaller
 
-Installation
+
+
+**Installation**
 
 Clone the repository
 
@@ -47,7 +53,9 @@ Install dependencies
 
 pip install -r requirements.txt
 
-Usage
+
+
+**Usage**
 
 Run the app from your virtual environment:
 
@@ -64,7 +72,9 @@ Minimize the app to system tray; left-click to restore, right-click to quit.
 
 Use the Quit button to close the app completely.
 
-Building a Standalone Executable
+
+
+**Building a Standalone Executable**
 
 If you want to run the app without Python:
 
@@ -89,7 +99,9 @@ Requires Yeelight bulb to have LAN control enabled in the Yeelight app.
 
 PyQt6 tray behavior may require additional dependencies on some Linux distributions.
 
-Contributing
+
+
+**Contributing**
 
 Fork the repository.
 
@@ -101,7 +113,9 @@ Push to the branch (git push origin feature-name).
 
 Open a pull request.
 
-License
+
+
+**License**
 
 MIT License — see LICENSE
  for details.
