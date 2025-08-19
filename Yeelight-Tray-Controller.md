@@ -46,7 +46,7 @@ Create a virtual environment and activate it
 
 python3 -m venv venv
 source venv/bin/activate    # Linux/macOS
-# or venv\Scripts\activate   # Windows
+/# or venv\Scripts\activate   # Windows
 
 
 Install dependencies
